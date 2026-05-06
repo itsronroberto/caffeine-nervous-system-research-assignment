@@ -1,26 +1,40 @@
-## title: "How Caffeine Affects the Nervous System" author: "Your Name" format: html: toc: true toc-depth: 2 theme: cosmo code-fold: false smooth-scroll: true embed-resources: true
+---
+title: "How Caffeine Affects the Nervous System"
+author: "Ron Roberto"
+date: "05/05/2026"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+    code-fold: false
+    smooth-scroll: true
+    embed-resources: true
+---
 
 # Introduction
 
-Caffeine is one of the most widely consumed psychoactive substances in the world and is commonly found in coffee, tea, energy drinks, and soft drinks (Nehlig, 2021). Many individuals consume caffeine daily to improve alertness, concentration, and energy levels. Despite its common use, caffeine produces significant physiological effects on the nervous system at the cellular and molecular level.
+Caffeine is one of the most widely consumed psychoactive substances in the world and is commonly found in coffee, tea, energy drinks, and soft drinks. Many individuals consume caffeine daily to improve alertness, concentration, and energy levels. Despite its common use, caffeine produces significant physiological effects on the nervous system at the cellular and molecular level.
 
-The primary mechanism of caffeine involves its interaction with neurotransmitter signaling in the brain. Specifically, caffeine acts as an adenosine receptor antagonist, meaning it blocks the action of adenosine, a neurotransmitter associated with sleepiness and reduced neural activity (Nehlig, 2021). By interfering with adenosine signaling, caffeine increases neuronal activity and indirectly increases the release of neurotransmitters such as dopamine and norepinephrine.
+The primary mechanism of caffeine involves its interaction with neurotransmitter signaling in the brain. Specifically, caffeine acts as an adenosine receptor antagonist, meaning it blocks the action of adenosine, a neurotransmitter associated with sleepiness and reduced neural activity (Nehlig, 2021). By interfering with adenosine signaling, caffeine increases neuronal activity and indirectly increases the release of neurotransmitters such as dopamine and norepinephrine (Nehlig, 2021).
 
 This article explores how caffeine affects the nervous system through its effects on neurotransmission, neural activity, and behavior. Research from peer-reviewed scientific literature is used to explain the anatomy and physiology underlying caffeine’s stimulating effects.
 
 # Overview of the Nervous System
 
-*Figure 1. Structural anatomy of a neuron and major components involved in nervous system communication, including dendrites, axons, synapses, and myelin sheath.*
-
 The nervous system is responsible for communication and coordination throughout the body. It is divided into two major components: the central nervous system (CNS) and the peripheral nervous system (PNS). The central nervous system consists of the brain and spinal cord, while the peripheral nervous system includes the nerves that extend throughout the body.
 
 The brain communicates through specialized cells called neurons. Neurons transmit information using electrical impulses and chemical messengers known as neurotransmitters. Neurotransmitters are released across synapses, allowing neurons to communicate with one another.
+
+![](neuron_diagram.png)
+
+*Figure 1. Structural anatomy of a neuron and major components involved in nervous system communication, including dendrites, axons, synapses, and myelin sheath.*
 
 Some neurotransmitters stimulate neural activity, while others inhibit it. The balance between excitatory and inhibitory neurotransmitters is essential for maintaining normal physiological function.
 
 # Adenosine and Normal Neural Function
 
-Adenosine is a neurotransmitter that plays an important role in regulating sleep and neural activity (Nehlig, 2021). Throughout the day, adenosine gradually accumulates in the brain as neurons remain active. As adenosine levels rise, it binds to adenosine receptors and slows neural activity, contributing to feelings of fatigue and drowsiness.
+Adenosine is a neurotransmitter that plays an important role in regulating sleep and neural activity. Throughout the day, neurons continuously use adenosine triphosphate (ATP) as a source of energy for cellular activity. As ATP is broken down during normal metabolic processes, adenosine is produced as a byproduct and gradually accumulates in the brain. As adenosine levels rise, it binds to adenosine receptors and slows neural activity, contributing to feelings of fatigue and drowsiness (Nehlig, 2021).
 
 This process is part of the body’s natural sleep-wake regulation system. Adenosine helps prevent overstimulation of neurons and promotes rest and recovery.
 
@@ -37,6 +51,8 @@ This increased neuronal activity stimulates the release of excitatory neurotrans
 As neural activity increases, individuals experience increased wakefulness, improved concentration, elevated mood, and enhanced mental performance.
 
 ## Mechanism Visualization
+
+![](adenosine_bind.png){width="479"}
 
 *Figure 2. Caffeine blocks adenosine receptors, preventing the normal fatigue signaling pathway.*
 
@@ -80,7 +96,7 @@ Overall, caffeine’s effects can be explained through its direct interaction wi
 
 Mateja, G. (2024). *Introduction to Human Biology Laboratory Workbook* (Version 4). The Community College of Baltimore County. Licensed under CC BY-SA 4.0.
 
-Wikimedia Commons. (n.d.). *Caffeine vs adenosine receptor interaction diagram*. <https://upload.wikimedia.org/wikipedia/commons/4/45/Caffeine_vs_adenosine.svg>
+Hjaltason, D. (2024). *Simplified diagram of normal adenosine A2A receptor function* \[Diagram\]. In *Can Caffeine Reduce the Chances of Parkinson’s Disease? A Review*. ResearchGate. <https://www.researchgate.net/figure/Simplified-diagram-of-normal-adenosine-A2A-receptor-function-Adenosine-secreted-from_fig1_394947618>
 
 # References
 
